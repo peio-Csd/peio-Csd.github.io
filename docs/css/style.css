@@ -883,8 +883,8 @@ a:hover { color: var(--laiton); }
 .defile { position: relative; }
 .defile .ecran {
   position: relative;
-  height: min(78svh, 660px);
-  min-height: 460px;
+  height: calc(min(78svh, 660px) - 44px);
+  min-height: 416px;
   overflow: hidden;
 }
 .defile .jauge { z-index: 20; }
@@ -931,7 +931,7 @@ a:hover { color: var(--laiton); }
    cliqué et dévoile la suivante dans un cercle qui s'élargit (voir sonar dans main.js) */
 .effervescence .fiche {
   position: absolute;
-  inset: 44px 0 28px;
+  inset: 0 0 28px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
   align-items: center;
@@ -1173,8 +1173,8 @@ footer .fin { font-family: var(--serif); font-size: 1.6rem; font-style: italic; 
   .journal .date { line-height: 1.6; }
   #rose { width: 54px; height: 54px; left: auto; right: 12px; bottom: 16px; }
   .defile .fiche p, .defile .volets li { font-size: 0.9rem; }
-  .effervescence .ecran { height: 82svh; }
-  .effervescence .fiche { grid-template-columns: 1fr; align-content: center; gap: 14px; inset: 36px 0 20px; padding: 18px; overflow-y: auto; }
+  .effervescence .ecran { height: calc(82svh - 36px); }
+  .effervescence .fiche { grid-template-columns: 1fr; align-content: center; gap: 14px; inset: 0 0 20px; padding: 18px; overflow-y: auto; }
   .effervescence .plaque { width: min(100%, 44svh); margin: 0 auto; }
   /* Le bouton de remontée se réduit à sa bulle pour ne pas couvrir le texte */
   .surface { left: 12px; right: auto; bottom: 20px; width: 40px; height: 40px; padding: 0; font-size: 0; letter-spacing: 0; }
