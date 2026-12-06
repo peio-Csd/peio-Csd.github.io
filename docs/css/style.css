@@ -500,15 +500,6 @@ h1 em { display: block; font-style: normal; }
 /* ---------- Sections (escales) ---------- */
 .escale { padding-top: clamp(60px, 10vw, 130px); }
 .escale-titre { margin-bottom: clamp(32px, 5vw, 56px); }
-.escale-titre .etiquette {
-  display: block;
-  margin-bottom: 10px;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--laiton);
-}
 h2 {
   margin: 0;
   font-family: var(--serif);
@@ -540,14 +531,6 @@ h2 {
   font-size: 1.9rem;
   font-weight: 500;
   line-height: 1.2;
-}
-.bloc h3::before {
-  content: attr(data-n);
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  color: var(--discret);
 }
 .bloc p { margin: 0 0 16px; }
 .bloc.intro p { font-family: var(--sans); font-size: clamp(1.4rem, 2.6vw, 1.95rem); line-height: 1.45; }
@@ -904,21 +887,7 @@ a:hover { color: var(--laiton); }
   min-height: 460px;
   overflow: hidden;
 }
-.defile .compteur {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  display: flex;
-  justify-content: space-between;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--laiton);
-}
-.defile .compteur, .defile .jauge { z-index: 20; }
-.defile .compteur b { font-weight: 500; color: var(--discret); }
+.defile .jauge { z-index: 20; }
 .defile .jauge {
   position: absolute;
   left: 0;
@@ -1014,7 +983,6 @@ a:hover { color: var(--laiton); }
   overflow: visible;
   padding: 20px 0 clamp(60px, 10vw, 140px);
 }
-.frise .compteur { display: none; }
 .frise .jauge { left: calc(50% - 0.5px); right: auto; top: 0; bottom: 0; width: 1px; height: auto; }
 .frise .jauge::after { transform-origin: top; transform: scaleY(var(--avance, 0)); }
 /* Une année par ligne (réglée par main.js), une colonne sur deux ; chaque fiche

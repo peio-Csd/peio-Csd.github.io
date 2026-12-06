@@ -70,7 +70,7 @@ function creerTraversee(galerie) {
     figure.appendChild(creerLegende(++numeroFigure, photo.alt || ''));
     bande.appendChild(figure);
   });
-  ecran.appendChild(creer('span', 'compteur', galerie.photos.length + ' ' + T.defiler));
+  ecran.appendChild(creer('span', 'compteur', T.defiler));
   ecran.appendChild(bande);
   ecran.appendChild(creer('span', 'jauge'));
   div.appendChild(ecran);
@@ -311,10 +311,6 @@ function creerDefile(bloc, mode) {
   const div = creer('div', 'defile ' + mode);
   div.dataset.mode = mode;
   const ecran = creer('div', 'ecran');
-  const total = String(bloc.liste.length).padStart(2, '0');
-  const compteur = creer('span', 'compteur');
-  compteur.append(creer('b', null, bloc.titre), creer('span', 'numero', '01 / ' + total));
-  ecran.appendChild(compteur);
   bloc.liste.forEach((item, i) => {
     const fiche = creerFiche(item, i, mode === 'frise' ? 'revele' : '');
     if (mode === 'frise') {
@@ -375,7 +371,6 @@ function placer(div, fiches, index, ancien, point) {
     fiches[index].classList.add('forme');
   }
   const n = fiches.length;
-  div.querySelector('.numero').textContent = String(index + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0');
   div.style.setProperty('--avance', index / Math.max(1, n - 1));
 }
 
@@ -462,12 +457,11 @@ function creerBulles(liste) {
   return div;
 }
 
-function creerBloc(bloc, numero, intro) {
+function creerBloc(bloc, intro) {
   // Une mise en scène fait plusieurs écrans de haut : elle n'atteindrait pas toujours le seuil d'apparition
   const defile = bloc.affichage === 'effervescence' || bloc.affichage === 'frise';
   const div = creer('div', 'bloc' + (defile ? '' : ' revele') + (bloc.cadre ? ' cadre' : '') + (intro ? ' intro' : '') + (bloc.affichage ? ' large' : ''));
   const h3 = creer('h3', null, bloc.titre);
-  h3.dataset.n = numero;
   div.appendChild(h3);
   if (bloc.texte) div.appendChild(creer('p', null, bloc.texte));
   if (bloc.liste && defile) {
@@ -494,14 +488,12 @@ function creerBloc(bloc, numero, intro) {
   return div;
 }
 
-// decalage : nombre de blocs déjà affichés ailleurs (la console), pour garder la numérotation
+// decalage : nombre de blocs déjà affichés ailleurs (la console)
 function creerSection(section, index, total, decalage = 0) {
   const el = creer('section', 'escale');
-  const n = String(index + 1).padStart(2, '0');
   if (section.rupture) el.appendChild(creerSonar());
 
   const entete = creer('header', 'escale-titre revele');
-  entete.appendChild(creer('span', 'etiquette', T.escale + ' ' + n + ' / ' + String(total).padStart(2, '0')));
   entete.appendChild(creer('h2', null, section.titre));
   entete.appendChild(creer('span', 'trait'));
   el.appendChild(entete);
@@ -516,7 +508,7 @@ function creerSection(section, index, total, decalage = 0) {
   section.blocs.forEach((bloc, i) => {
     ajouterVisuel(conteneur, bloc, false);
     if (bloc.poissons === 'fanfare') conteneur.appendChild(creerFanfare());
-    const div = creerBloc(bloc, n + '.' + (i + 1 + decalage), index === 0 && i === 0 && !decalage && !bloc.liste);
+    const div = creerBloc(bloc, index === 0 && i === 0 && !decalage && !bloc.liste);
     if (enGrille) div.style.setProperty('--i', i);
     conteneur.appendChild(div);
   });

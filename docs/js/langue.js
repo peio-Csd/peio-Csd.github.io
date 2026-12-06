@@ -6,8 +6,7 @@ const TEXTES = {
   fr: {
     locale: 'fr-FR',
     depuis: 'Depuis',
-    escale: 'Escale',
-    defiler: 'photos · faire défiler →',
+    defiler: 'faire défiler →',
     sondage: 'Sondage en cours…',
     credit: 'Photo : ',
     consigne: 'Cliquez sur la fiche pour la faire défiler →',
@@ -43,8 +42,7 @@ const TEXTES = {
   en: {
     locale: 'en-GB',
     depuis: 'Since',
-    escale: 'Port of call',
-    defiler: 'photos · scroll →',
+    defiler: 'scroll →',
     sondage: 'Sounding in progress…',
     credit: 'Photo: ',
     consigne: 'Click the card to see the next one →',
