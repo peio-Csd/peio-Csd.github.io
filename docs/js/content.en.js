@@ -74,13 +74,13 @@ const CONTENT_EN = {
           "titre": "Education",
           "affichage": "frise",
           "liste": [
-            "2011 — Joining the conservatoire: I started the trombone at the Conservatoire Maurice Ravel in Bayonne. At the same time, I took up lifesaving sport at the Biarritz Sauvetage Côtier club",
-            "2020 — Lycée André Malraux, Biarritz: entered the general track, while keeping up both the conservatoire and competitive lifesaving",
-            "2022 — Music and first aid: Certificat d'Études Musicales: end-of-cycle diploma from the conservatoire; First aid: PSE1, PSE2, BNSSA and SSAL training with Biarritz Sauvetage Côtier, until 2023",
-            "2023 — Baccalauréat and admission to INSA Rennes: General baccalauréat: obtained at Lycée André Malraux, as I finished my time at the conservatoire; High-Level Artist: admitted to INSA Rennes with this status, which adapts the curriculum to combine engineering studies and musical practice; Common core: two years of general scientific training before choosing a specialisation",
-            "2025 — Computer Science department: I chose computer science for my last three years of school, alongside my first research project, on AI sheet music recognition (OMR)",
+            "2028 — Engineering degree (expected): end of my studies at INSA Rennes, with an engineering degree in computer science specialised in cybersecurity",
             "2026 — Cybersecurity track: I chose the department's cybersecurity track, following on from my internship at DXC on the security challenges of agentic AI and the wind turbine project on cybersecurity in the energy sector",
-            "2028 — Engineering degree (expected): end of my studies at INSA Rennes, with an engineering degree in computer science specialised in cybersecurity"
+            "2025 — Computer Science department: I chose computer science for my last three years of school, alongside my first research project, on AI sheet music recognition (OMR)",
+            "2023 — Baccalauréat and admission to INSA Rennes: General baccalauréat: obtained at Lycée André Malraux, as I finished my time at the conservatoire; High-Level Artist: admitted to INSA Rennes with this status, which adapts the curriculum to combine engineering studies and musical practice; Common core: two years of general scientific training before choosing a specialisation",
+            "2022 — Music and first aid: Certificat d'Études Musicales: end-of-cycle diploma from the conservatoire; First aid: PSE1, PSE2, BNSSA and SSAL training with Biarritz Sauvetage Côtier, until 2023",
+            "2020 — Lycée André Malraux, Biarritz: entered the general track, while keeping up both the conservatoire and competitive lifesaving",
+            "2011 — Joining the conservatoire: I started the trombone at the Conservatoire Maurice Ravel in Bayonne. At the same time, I took up lifesaving sport at the Biarritz Sauvetage Côtier club"
           ]
         },
         {
